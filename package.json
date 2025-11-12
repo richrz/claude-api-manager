@@ -1,0 +1,21 @@
+{
+  "name": "claude-api-manager",
+  "version": "1.0.0",
+  "description": "A CLI tool to manage multiple Claude API configurations.",
+  "main": "src/cam.js",
+  "bin": {
+    "cam": "src/cam.js"
+  },
+  "scripts": {
+    "start": "node src/cam.js",
+    "install": "bash install.sh"
+  },
+  "keywords": [
+    "claude",
+    "api",
+    "manager"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
